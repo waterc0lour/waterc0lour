@@ -1,5 +1,6 @@
-<img width="400" height="283" alt="84eddeca09ff799df7a9841a669a546d" src="https://github.com/user-attachments/assets/3d376064-85b6-4eb8-aa7c-70641d9533ac" />
- ㅤ  apagenderㅤ⸽ㅤi͟n͟t͟ㅤfreelyㅤ±ㅤw2i ㅤ
+<img width="281" height="281" alt="505d0f0555aee85861ebb52f2367ac97" src="https://github.com/user-attachments/assets/fdbd3f39-0191-4696-a2a9-4286bedbedb5" />
+
+ ㅤ nonbinary + apagenderㅤ.ㅤi͟n͟t͟ㅤfreely ㅤ
 
  <p align="center"> <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31tg7iljwh2f6cfwdu442lr3r3wa&cover_image=true&theme=novatorem&show_offline=false&background_color=4976bf&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=true">
